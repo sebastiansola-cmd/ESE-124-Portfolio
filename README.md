@@ -2,9 +2,9 @@
 
 ## About me
 
-[Your name and one or two sentences about yourself or your technical interests.]
+My name is Sebastian Sola, and I'm interested in expanding my coding skills to improve my capabilities with microcontrollers
 
-## [Project name]
+## Final Project
 
 **What it does:** [Describe what the program does in one or two sentences.]
 
