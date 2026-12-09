@@ -1,0 +1,4 @@
+maze: mazes/m3_no_exit.txt (6 x 8, 19 open cells)
+algo  steps  path_len  max_container  reached_exit
+BFS   15     -1        3              no
+DFS   15     -1        4              no

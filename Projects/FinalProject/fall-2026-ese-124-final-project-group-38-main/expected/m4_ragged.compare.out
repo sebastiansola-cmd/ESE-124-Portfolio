@@ -1,0 +1,4 @@
+maze: mazes/m4_ragged.txt (5 x 10, 17 open cells)
+algo  steps  path_len  max_container  reached_exit
+BFS   17     12        2              yes
+DFS   13     12        3              yes

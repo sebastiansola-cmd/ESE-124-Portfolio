@@ -1,0 +1,4 @@
+maze: mazes/m2_loops.txt (7 x 11, 32 open cells)
+algo  steps  path_len  max_container  reached_exit
+BFS   18     9         3              yes
+DFS   18     17        4              yes

@@ -1,0 +1,8 @@
+maze: mazes/m3_no_exit.txt (6 x 8, 19 open cells)
+algo: DFS
+start: (1, 0)
+result: no path to an exit
+path_len: -1
+path: none
+steps: 15
+max_container: 4

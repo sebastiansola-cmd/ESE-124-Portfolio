@@ -1,0 +1,7 @@
+# id  maze_file              start  keys
+# collect the 7, step off and back on (must not count twice), collect the 3, reach E
+1     mazes/m1_small.txt     5,2    adaddddwwwwddd
+# walk into walls (no move), then quit
+2     mazes/m1_small.txt     1,1    wawq
+# arrow-free WASD in upper case, stop when keys run out
+3     mazes/m4_ragged.txt    1,1    SDDDDDW

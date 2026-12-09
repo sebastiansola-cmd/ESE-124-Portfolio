@@ -1,0 +1,9 @@
+maze: mazes/m2_loops.txt (7 x 11, 32 open cells)
+algo: BFS
+start: (1, 0)
+result: exit reached at (1, 9)
+path_len: 9
+path: (1, 0) -> (1, 1) -> (1, 2) -> (1, 3) -> (1, 4) -> (1, 5) -> (1, 6) -> (1, 7) -> (1, 8) -> (1, 9)
+steps: 18
+max_container: 3
+farthest: (5, 9) at distance 13

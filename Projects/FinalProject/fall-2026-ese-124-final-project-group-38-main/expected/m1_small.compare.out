@@ -1,0 +1,4 @@
+maze: mazes/m1_small.txt (7 x 9, 26 open cells)
+algo  steps  path_len  max_container  reached_exit
+BFS   21     16        2              yes
+DFS   25     16        3              yes
